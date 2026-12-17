@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tahreem Haseeb
 
-<!--
-**tahreemhaseeb/tahreemhaseeb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer & Content Writer from Multan, Pakistan. I build clean, mobile-friendly websites for small businesses.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- Bootstrap
+- WordPress
+- Canva
+- Content Writing
+
+## Links
+
+- Portfolio: https://tahreemhaseeb.github.io
+- LinkedIn: https://www.linkedin.com/in/tahreem-haseeb-74389532a
+
+Open to remote projects and long-term collaborations.
